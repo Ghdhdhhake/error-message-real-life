@@ -11,7 +11,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The entry itself. One sentence, twenty-four words, deadpan code
+// The entry itself. One sentence, nineteen words, deadpan code
 // up front and the punchline trailing at the end, where a good
 // error message puts the part you actually remember.
 const ENTRY =
