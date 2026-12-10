@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/ghdhdhhake/error-message-real-life/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
 [![reward](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/ghdhdhhake/error-message-real-life/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
 
-One funny error message for a real-life problem: opening the fridge again and again, hoping food has magically appeared, told as a deadpan system error.
+One funny error message for a real-life problem: opening the fridge again and again, hoping food has magically appeared since the last check, told as a deadpan system error.
 
 ## The entry
 

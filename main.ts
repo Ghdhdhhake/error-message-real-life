@@ -3,7 +3,8 @@
 // The joke: opening the fridge again and again hoping food has magically
 // appeared, told as a deadpan system error. The code is the punchline's
 // setup — a cache miss means nothing new was found — and the sentence
-// stays tight: one sentence, 19 words, funniest words last.
+// stays tight: one sentence, 19 words, with the funniest words saved
+// for last so the error code sets up the payoff instead of spoiling it.
 //
 // Gate: /output/entry.txt must be UTF-8 text of 1 to 180 characters,
 // not only white space. The asserts below enforce that before writing.
